@@ -1,3 +1,6 @@
 [submodule "StopWatch"]
 	path = StopWatch
 	url = https://github.com/omda777/StopWatch
+[submodule "Fawry-lms"]
+	path = Fawry-lms
+	url = https://github.com/omda777/Fawry-lms
